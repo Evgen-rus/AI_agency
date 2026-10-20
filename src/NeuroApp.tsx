@@ -47,25 +47,21 @@ function ProcessScene() {
       title: 'Обнаружен риск',
       description: 'КП отправлено, но следующий шаг не назначен.',
       status: 'Требует внимания',
-      icon: 'risk' as const,
     },
     {
       title: 'Собран контекст',
       description: 'CRM, история общения и открытые вопросы — рядом.',
       status: 'Контекст собран',
-      icon: 'layers' as const,
     },
     {
       title: 'Предложено действие',
       description: 'Уточнить вопросы к КП и согласовать обсуждение.',
       status: 'Есть следующий шаг',
-      icon: 'spark' as const,
     },
     {
       title: 'Действие менеджера',
       description: 'Менеджер продолжает диалог с клиентом.',
       status: 'Решение за человеком',
-      icon: 'people' as const,
     },
   ];
   return (

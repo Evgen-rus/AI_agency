@@ -14,7 +14,6 @@ body:has(.brand-site) {
   --brand-paper: #fafaf8;
   --brand-ink: #111820;
   --brand-muted: #505c6b;
-  --brand-blue: #1261b8;
   --brand-line: #dce1e5;
   --brand-elevation: 0 14px 48px -16px rgb(25 40 58 / 18%);
   color: var(--brand-ink);
@@ -128,7 +127,7 @@ body:has(.brand-site) {
   line-height: 1.65;
 }
 .brand-large-copy {
-  font-size: 25px;
+  font-size: 24px;
   line-height: 1.5;
   letter-spacing: -0.02em;
 }
@@ -183,11 +182,11 @@ body:has(.brand-site) {
 }
 .brand-button.is-secondary {
   background: transparent;
-  border-color: #aab3bc;
+  border-color: #aebac5;
   color: var(--brand-ink);
 }
 .brand-button.is-secondary:hover {
-  background: #eef1f3;
+  background: #eef3f6;
 }
 .brand-text-link {
   display: inline-flex;
@@ -234,11 +233,11 @@ body:has(.brand-site) {
   white-space: nowrap;
 }
 .brand-wordmark span {
-  color: #667080;
+  color: #505c6b;
 }
 .brand-product-label {
   padding-left: 20px;
-  border-left: 1px solid #c7d3e1;
+  border-left: 1px solid #b4cce4;
   font-size: 17px;
   color: #1261b8;
   font-weight: 600;
@@ -257,7 +256,7 @@ body:has(.brand-site) {
 .brand-header-cta {
   background: #111820;
   color: #fff;
-  border-radius: 30px;
+  border-radius: 40px;
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -266,7 +265,7 @@ body:has(.brand-site) {
   font-size: 13px;
 }
 .brand-header-cta:hover {
-  background: #344250;
+  background: #2f3c48;
 }
 .brand-header-cta .brand-icon {
   width: 18px;
@@ -332,12 +331,12 @@ body:has(.brand-site) {
   align-items: center;
   font-size: 13px;
   line-height: 1.6;
-  color: #475464;
+  color: #505c6b;
 }
 .agency-principles .brand-icon {
   width: 32px;
   height: 32px;
-  color: #44515d;
+  color: #505c6b;
   padding: 4px;
   background: rgb(255 255 255 / 70%);
   border-radius: 50%;
@@ -395,7 +394,7 @@ body:has(.brand-site) {
   gap: 10px;
   font-size: 12px;
   padding: 12px 8px;
-  border-top: 1px solid #dce5e2;
+  border-top: 1px solid var(--brand-line);
   color: #225c4a;
 }
 .agency-floating-answer .brand-icon {
@@ -408,17 +407,17 @@ body:has(.brand-site) {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #44534b;
+  color: #53625c;
 }
 .agency-photo-caption span {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #34785c;
+  background: #2c8968;
 }
 .agency-products {
   padding-top: 72px;
-  background: linear-gradient(180deg, #fafaf8, #f2f3f5 100%);
+  background: linear-gradient(180deg, #fafaf8, #eef3f6 100%);
 }
 .agency-products .brand-section-heading h2 {
   max-width: 680px;
@@ -500,8 +499,8 @@ body:has(.brand-site) {
   color: #d4e1da;
 }
 .agency-product-1 .brand-icon-box {
-  color: #eefbef;
-  background: #417b56;
+  color: #d4e1da;
+  background: #39634a;
 }
 .agency-product-2 {
   grid-column: 1 / 8;
@@ -513,17 +512,17 @@ body:has(.brand-site) {
   color: #fff;
 }
 .agency-product-2 p {
-  color: #d6deda;
+  color: #d4e1da;
 }
 .agency-product-2 .brand-icon-box {
-  background: #48514c;
+  background: #53625c;
   color: #fff;
 }
 .agency-product-3 {
   grid-column: 8 / 13;
   min-height: 400px;
   margin-top: 12px;
-  background: linear-gradient(135deg, #fff, #efedf6);
+  background: linear-gradient(135deg, #fff, #f1ecff);
 }
 .agency-lead-scene {
   display: flex;
@@ -542,7 +541,7 @@ body:has(.brand-site) {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  color: #7054b7;
+  color: #5a429d;
   background: #ede5ff;
   flex: 0 0 auto;
 }
@@ -552,7 +551,7 @@ body:has(.brand-site) {
 .agency-lead-scene span {
   display: block;
   font-size: 11px;
-  color: #6c5c8f;
+  color: #615c72;
 }
 .agency-lead-scene strong {
   display: block;
@@ -565,13 +564,13 @@ body:has(.brand-site) {
   top: -18px;
   right: 4px;
   font-size: 10px;
-  color: #655779;
+  color: #615c72;
 }
 .agency-signal-line {
   height: 3px;
   margin-top: 12px;
-  background: linear-gradient(90deg, #cfc0f0 35%, #eae3f5 35%);
-  border-radius: 8px;
+  background: linear-gradient(90deg, #d5d1e1 35%, #ede5ff 35%);
+  border-radius: 10px;
 }
 .agency-voice-scene {
   margin-top: 25px;
@@ -590,7 +589,7 @@ body:has(.brand-site) {
   width: 2px;
   flex: 1;
   max-width: 4px;
-  border-radius: 3px;
+  border-radius: 6px;
   opacity: 0.8;
 }
 .agency-call-caption {
@@ -606,7 +605,7 @@ body:has(.brand-site) {
   font-size: 13px;
 }
 .agency-call-caption .brand-icon {
-  color: #cfebd5;
+  color: #d4e1da;
 }
 .agency-voice-scene small {
   font-size: 10px;
@@ -616,9 +615,9 @@ body:has(.brand-site) {
   margin-top: 28px;
   border-radius: 16px;
   padding: 20px;
-  background: #f7f9f8;
-  color: #182723;
-  box-shadow: 0 10px 30px -15px #000;
+  background: #eef3f6;
+  color: #111820;
+  box-shadow: 0 10px 30px -15px #111820;
   transform: rotate(-2deg);
 }
 .agency-control-header {
@@ -641,7 +640,7 @@ body:has(.brand-site) {
   align-items: center;
   gap: 10px;
   padding-block: 16px;
-  border-top: 1px solid #dde4df;
+  border-top: 1px solid var(--brand-line);
   font-size: 12px;
 }
 .agency-risk-tag {
@@ -658,7 +657,7 @@ body:has(.brand-site) {
   background: #e8f1ed;
   border-radius: 10px;
   font-size: 12px;
-  color: #2b5c47;
+  color: #225c4a;
 }
 .agency-control-next .brand-icon {
   width: 18px;
@@ -684,7 +683,7 @@ body:has(.brand-site) {
 .agency-agent-tasks .brand-icon {
   width: 21px;
   height: 21px;
-  color: #626076;
+  color: #615c72;
 }
 .agency-business-row {
   display: grid;
@@ -702,11 +701,11 @@ body:has(.brand-site) {
   margin-top: 4px;
   width: 30px;
   height: 30px;
-  color: #4d6474;
+  color: #506a82;
 }
 .agency-business-question h3 {
   max-width: 410px;
-  font-size: 26px;
+  font-size: 24px;
 }
 .agency-direction-name {
   display: block;
@@ -721,7 +720,7 @@ body:has(.brand-site) {
   margin-top: 22px;
 }
 .brand-approach {
-  background: #eef1f1;
+  background: #eef3f6;
 }
 .brand-approach-steps {
   display: grid;
@@ -732,7 +731,7 @@ body:has(.brand-site) {
   gap: 32px;
 }
 .brand-approach-steps li {
-  border-top: 1px solid #c3ced0;
+  border-top: 1px solid var(--brand-line);
   padding-top: 24px;
 }
 .brand-step-number {
@@ -748,7 +747,7 @@ body:has(.brand-site) {
   margin-bottom: 22px;
 }
 .brand-approach-steps h3 {
-  font-size: 21px;
+  font-size: 22px;
   margin-bottom: 12px;
 }
 .brand-approach-steps p {
@@ -793,7 +792,7 @@ body:has(.brand-site) {
 .agency-chat-message {
   margin-left: 40px;
   padding: 18px 22px;
-  border-radius: 18px 18px 4px 18px;
+  border-radius: 16px 16px 6px 16px;
   background: #fff;
   font-size: 15px;
 }
@@ -804,11 +803,11 @@ body:has(.brand-site) {
   align-items: start;
 }
 .agency-chat-reply .brand-icon {
-  color: #6b57a3;
+  color: #5a429d;
 }
 .agency-chat-reply p {
   font-size: 15px;
-  color: #4d4562;
+  color: #615c72;
 }
 .agency-chat-note {
   display: flex;
@@ -817,7 +816,7 @@ body:has(.brand-site) {
   padding-top: 20px;
   border-top: 1px solid #d5d1e1;
   font-size: 12px;
-  color: #625a75;
+  color: #615c72;
 }
 .agency-about {
   border-top: 1px solid var(--brand-line);
@@ -834,7 +833,7 @@ body:has(.brand-site) {
   color: var(--brand-ink);
 }
 .brand-contact {
-  background: #eaf0f3;
+  background: #eef3f6;
 }
 .brand-contact-grid {
   display: grid;
@@ -851,7 +850,7 @@ body:has(.brand-site) {
   gap: 16px;
   margin-top: 36px;
   font-size: 14px;
-  color: #435564;
+  color: #506a82;
 }
 .brand-contact-form {
   padding: 32px;
@@ -902,11 +901,11 @@ body:has(.brand-site) {
 }
 .brand-contact-form input::placeholder,
 .brand-contact-form textarea::placeholder {
-  color: #596875;
+  color: #505c6b;
   opacity: 1;
 }
 .brand-contact-form [aria-invalid="true"] {
-  border-color: #ab3131;
+  border-color: #a12929;
 }
 .brand-field-error {
   display: block;
@@ -915,7 +914,7 @@ body:has(.brand-site) {
   color: #a12929;
 }
 .brand-draft {
-  border-top: 1px solid #c8d5dd;
+  border-top: 1px solid var(--brand-line);
   padding-top: 24px;
   margin-top: 24px;
 }
@@ -942,7 +941,7 @@ body:has(.brand-site) {
   align-items: start;
 }
 .brand-footer .brand-wordmark {
-  font-size: 23px;
+  font-size: 22px;
 }
 .brand-footer p {
   margin-top: 14px;
@@ -974,8 +973,8 @@ body:has(.brand-site) {
 .neuro-opening {
   padding-top: 54px;
   background:
-    radial-gradient(ellipse at 90% 95%, #dceaf5 0%, transparent 46%),
-    linear-gradient(180deg, #fafaf8, #fff 70%, #f3f7fa);
+    radial-gradient(ellipse at 90% 95%, #edf3f8 0%, transparent 46%),
+    linear-gradient(180deg, #fafaf8, #fff 70%, #eef3f6);
 }
 .neuro-hero {
   display: grid;
@@ -988,7 +987,7 @@ body:has(.brand-site) {
   padding-bottom: 48px;
 }
 .neuro-hero h1 {
-  font-size: clamp(42px, 3.8vw, 56px);
+  font-size: clamp(48px, 3.8vw, 52px);
   font-weight: 650;
   line-height: 1.1;
 }
@@ -1093,7 +1092,7 @@ body:has(.brand-site) {
   height: 183px;
   border-radius: 12px;
   margin-top: 12px;
-  background: #f0f3f6;
+  background: #eef3f6;
   overflow: hidden;
   position: relative;
 }
@@ -1108,7 +1107,7 @@ body:has(.brand-site) {
   gap: 6px;
   margin-top: 12px;
   font-size: 9px;
-  color: #334757;
+  color: #365d81;
   line-height: 1.5;
 }
 .neuro-stage-status i {
@@ -1117,17 +1116,17 @@ body:has(.brand-site) {
   flex: 0 0 auto;
   border-radius: 50%;
   background: #2c8968;
-  box-shadow: 0 0 0 3px #eaf4ef;
+  box-shadow: 0 0 0 3px #e8f1ed;
   margin-left: 4px;
 }
 .neuro-process-card-0 .neuro-stage-status i {
-  background: #ac713c;
-  box-shadow: 0 0 0 3px #f7efe5;
+  background: #8e4d25;
+  box-shadow: 0 0 0 3px #f5e9db;
 }
 .neuro-process figcaption {
   font-size: 10px;
   text-align: right;
-  color: #536778;
+  color: #506a82;
   margin-top: 18px;
 }
 .neuro-risk-mini {
@@ -1139,7 +1138,7 @@ body:has(.brand-site) {
   align-items: center;
   gap: 6px;
   font-size: 10px;
-  color: #536373;
+  color: #506a82;
 }
 .neuro-mini-heading .brand-icon {
   width: 14px;
@@ -1153,20 +1152,20 @@ body:has(.brand-site) {
 }
 .neuro-mini-rule {
   height: 1px;
-  background: #dbe2e8;
+  background: var(--brand-line);
   margin-block: 12px;
 }
 .neuro-mini-label {
   display: block;
   font-size: 9px;
-  color: #536373;
+  color: #506a82;
 }
 .neuro-mini-risk {
   display: flex;
   gap: 4px;
   align-items: center;
   font-size: 10px;
-  color: #915e2c;
+  color: #8e4d25;
   margin-top: 6px;
 }
 .neuro-mini-risk .brand-icon {
@@ -1182,13 +1181,13 @@ body:has(.brand-site) {
   right: 5px;
   padding: 8px;
   background: white;
-  border-radius: 8px;
-  box-shadow: 0 5px 12px -4px #c5cdd4;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px -4px #b4cce4;
   font-size: 9px;
   line-height: 1.5;
 }
 .neuro-risk-float .brand-icon {
-  color: #3e76aa;
+  color: #397cc3;
   width: 19px;
   height: 19px;
 }
@@ -1204,13 +1203,13 @@ body:has(.brand-site) {
   line-height: 1.5;
 }
 .neuro-context-mini .brand-icon {
-  color: #42719f;
+  color: #397cc3;
   width: 18px;
   height: 18px;
 }
 .neuro-context-mini small {
   font-size: 9px;
-  color: #556778;
+  color: #506a82;
 }
 .neuro-advice-mini {
   padding: 15px 10px;
@@ -1220,7 +1219,7 @@ body:has(.brand-site) {
   gap: 9px;
 }
 .neuro-advice-mini > .brand-icon {
-  color: #3177bd;
+  color: #397cc3;
   height: 23px;
   width: 23px;
 }
@@ -1232,9 +1231,9 @@ body:has(.brand-site) {
   font-size: 9px;
   background: white;
   padding: 5px 7px;
-  border-radius: 5px;
+  border-radius: 6px;
   width: 100%;
-  color: #466078;
+  color: #506a82;
 }
 .neuro-human-caption {
   position: absolute;
@@ -1243,7 +1242,7 @@ body:has(.brand-site) {
   right: 6px;
   background: rgb(255 255 255 / 95%);
   padding: 8px 6px;
-  border-radius: 8px;
+  border-radius: 10px;
   display: flex;
   gap: 5px;
   align-items: center;
@@ -1255,7 +1254,7 @@ body:has(.brand-site) {
   color: #1261b8;
 }
 .neuro-capability-strip {
-  border-top: 1px solid #d2e0eb;
+  border-top: 1px solid var(--brand-line);
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   padding-block: 28px 34px;
@@ -1282,14 +1281,14 @@ body:has(.brand-site) {
 }
 .neuro-risk-list article {
   padding-top: 28px;
-  border-top: 1px solid #d8e1e8;
+  border-top: 1px solid var(--brand-line);
 }
 .neuro-risk-list .brand-icon-box {
   color: #1261b8;
   background: #eaf1f8;
 }
 .neuro-risk-list h3 {
-  font-size: 23px;
+  font-size: 24px;
   margin-block: 20px 14px;
 }
 .neuro-risk-list p {
@@ -1327,7 +1326,7 @@ body:has(.brand-site) {
 .neuro-demo-title > span {
   margin-left: auto;
   font-size: 10px;
-  color: #586a7c;
+  color: #506a82;
 }
 .neuro-list-labels {
   display: grid;
@@ -1335,7 +1334,7 @@ body:has(.brand-site) {
   padding: 0 14px 12px;
   gap: 12px;
   font-size: 10px;
-  color: #5b6c7c;
+  color: #506a82;
 }
 .neuro-situation-buttons {
   display: grid;
@@ -1347,21 +1346,21 @@ body:has(.brand-site) {
   align-items: center;
   gap: 12px;
   padding: 20px 14px;
-  border: 1px solid #dfe5eb;
+  border: 1px solid var(--brand-line);
   border-radius: 12px;
   background: #fff;
-  color: #3d4e60;
+  color: #365d81;
   text-align: left;
   font-size: 12px;
   line-height: 1.6;
 }
 .neuro-situation-buttons button[aria-pressed="true"] {
-  border-color: #5591cd;
+  border-color: #397cc3;
   background: #edf5fd;
-  color: #164f85;
+  color: #0c55a0;
 }
 .neuro-situation-buttons button:hover {
-  background: #f3f7fb;
+  background: #eef3f6;
 }
 .neuro-situation-buttons .brand-icon {
   width: 17px;
@@ -1372,8 +1371,8 @@ body:has(.brand-site) {
   font-size: 11px;
 }
 .neuro-deal-detail {
-  background: #f5f8fb;
-  border-left: 1px solid #dfe7ee;
+  background: #edf3f8;
+  border-left: 1px solid var(--brand-line);
   padding: 32px;
   min-height: 500px;
 }
@@ -1390,7 +1389,7 @@ body:has(.brand-site) {
   width: 20px;
 }
 .neuro-deal-detail h3 {
-  font-size: 25px;
+  font-size: 24px;
   margin-bottom: 16px;
 }
 .neuro-deal-detail > p {
@@ -1408,16 +1407,16 @@ body:has(.brand-site) {
   align-items: center;
   gap: 10px;
   font-size: 12px;
-  color: #4b6075;
+  color: #506a82;
 }
 .neuro-evidence .brand-icon {
   width: 16px;
   height: 16px;
-  color: #397daf;
+  color: #397cc3;
 }
 .neuro-recommendation {
   margin-block: 24px 16px;
-  border-top: 1px solid #cfdeeb;
+  border-top: 1px solid var(--brand-line);
   padding-top: 20px;
 }
 .neuro-recommendation > span {
@@ -1430,14 +1429,14 @@ body:has(.brand-site) {
 }
 .neuro-recommendation p {
   font-size: 16px;
-  color: #223f5a;
+  color: #365d81;
   margin-top: 12px;
 }
 .neuro-deal-detail > small {
   display: block;
   margin-top: 16px;
   font-size: 11px;
-  color: #566c80;
+  color: #506a82;
 }
 .neuro-role-grid {
   display: grid;
@@ -1453,26 +1452,26 @@ body:has(.brand-site) {
   gap: 6px;
   margin-top: 32px;
   padding: 5px;
-  border-radius: 30px;
-  background: #eaf0f5;
+  border-radius: 40px;
+  background: #eef3f6;
   width: fit-content;
 }
 .neuro-role-buttons button {
   border: 0;
   background: transparent;
-  color: #466077;
+  color: #506a82;
   padding: 12px 22px;
   border-radius: 24px;
   font-size: 14px;
 }
 .neuro-role-buttons button[aria-pressed="true"] {
-  color: #164e80;
+  color: #0c55a0;
   background: #fff;
-  box-shadow: 0 3px 10px -5px #6b8ba9;
+  box-shadow: 0 3px 10px -5px #b4cce4;
 }
 .neuro-role-detail {
   padding: 40px;
-  background: #eef4f8;
+  background: #eef3f6;
   border-radius: 24px;
   min-height: 350px;
 }
@@ -1482,7 +1481,7 @@ body:has(.brand-site) {
 }
 .neuro-role-detail h3 {
   margin-block: 24px;
-  font-size: 26px;
+  font-size: 24px;
 }
 .neuro-role-detail ul {
   padding: 0;
@@ -1496,7 +1495,7 @@ body:has(.brand-site) {
   align-items: start;
   gap: 12px;
   font-size: 14px;
-  color: #435e75;
+  color: #506a82;
 }
 .neuro-role-detail li .brand-icon {
   width: 18px;
@@ -1538,7 +1537,7 @@ body:has(.brand-site) {
   font-size: 24px;
   font-weight: 400;
   line-height: 1;
-  color: #4a6883;
+  color: #506a82;
 }
 .neuro-faq details[open] summary > span {
   transform: rotate(45deg);
@@ -1571,7 +1570,7 @@ body:has(.brand-site) {
     gap: 16px;
   }
   .brand-wordmark {
-    font-size: 23px;
+    font-size: 22px;
   }
   .brand-nav {
     gap: 20px;
@@ -1597,7 +1596,7 @@ body:has(.brand-site) {
     grid-template-columns: 58% 42%;
   }
   .agency-hero h1 {
-    font-size: 54px;
+    font-size: 52px;
   }
   .agency-hero .brand-intro {
     font-size: 18px;
@@ -1621,7 +1620,7 @@ body:has(.brand-site) {
     padding: 26px;
   }
   .agency-product h3 {
-    font-size: 26px;
+    font-size: 24px;
   }
   .agency-product > p {
     font-size: 15px;
@@ -1705,7 +1704,7 @@ body:has(.brand-site) {
     gap: 28px;
   }
   .neuro-risk-list h3 {
-    font-size: 21px;
+    font-size: 22px;
   }
   .neuro-deal-list,
   .neuro-deal-detail {
@@ -1737,7 +1736,7 @@ body:has(.brand-site) {
     gap: 12px;
   }
   .brand-wordmark {
-    font-size: 21px;
+    font-size: 22px;
   }
   .brand-header-cta > .brand-icon {
     display: none;
@@ -1786,7 +1785,7 @@ body:has(.brand-site) {
     padding: 22px;
   }
   .agency-product h3 {
-    font-size: 23px;
+    font-size: 22px;
   }
   .agency-product-top {
     align-items: start;
@@ -1820,7 +1819,7 @@ body:has(.brand-site) {
     align-items: start;
   }
   .brand-section-heading h2 {
-    font-size: 34px;
+    font-size: 32px;
   }
   .brand-section-heading > p {
     max-width: 270px;
@@ -1876,7 +1875,7 @@ body:has(.brand-site) {
     gap: 24px;
   }
   .neuro-risk-list h3 {
-    font-size: 19px;
+    font-size: 22px;
   }
   .neuro-risk-list p {
     font-size: 14px;
@@ -1893,7 +1892,7 @@ body:has(.brand-site) {
     width: calc(100% - 40px);
   }
   .brand-site h1 {
-    font-size: 38px;
+    font-size: 40px;
     letter-spacing: -0.035em;
   }
   .brand-site h2 {
@@ -1940,12 +1939,12 @@ body:has(.brand-site) {
     min-height: 44px;
     border: 0;
     background: transparent;
-    color: #293d4f;
+    color: #365d81;
     padding: 8px 0 8px 8px;
     font-size: 12px;
   }
   .brand-menu-toggle span {
-    font-size: 23px;
+    font-size: 22px;
     line-height: 1;
   }
   .brand-nav {
@@ -2054,7 +2053,7 @@ body:has(.brand-site) {
     margin: 0;
   }
   .agency-product h3 {
-    font-size: 25px;
+    font-size: 24px;
   }
   .agency-product > p {
     font-size: 15px;
@@ -2130,7 +2129,7 @@ body:has(.brand-site) {
     grid-row: 1 / 3;
   }
   .brand-approach-steps h3 {
-    font-size: 21px;
+    font-size: 22px;
   }
   .brand-approach-steps p {
     font-size: 15px;
@@ -2154,7 +2153,7 @@ body:has(.brand-site) {
     font-size: 10px;
   }
   .brand-large-copy {
-    font-size: 23px;
+    font-size: 22px;
   }
   .brand-contact-detail {
     margin-top: 24px;
@@ -2186,7 +2185,7 @@ body:has(.brand-site) {
     padding-top: 36px;
   }
   .neuro-hero h1 {
-    font-size: 38px;
+    font-size: 40px;
     max-width: 520px;
   }
   .neuro-hero .brand-intro {
@@ -2243,7 +2242,7 @@ body:has(.brand-site) {
     height: 9px;
     border-radius: 50%;
     background: #397cc3;
-    box-shadow: 0 0 0 5px #e6eef7;
+    box-shadow: 0 0 0 5px #edf3f8;
   }
   .neuro-process-title {
     min-height: 0;
@@ -2355,7 +2354,7 @@ body:has(.brand-site) {
     gap: 32px;
   }
   .neuro-risk-list h3 {
-    font-size: 23px;
+    font-size: 24px;
   }
   .neuro-risk-list p {
     font-size: 16px;
@@ -2375,7 +2374,7 @@ body:has(.brand-site) {
   }
   .neuro-deal-detail {
     border-left: 0;
-    border-top: 1px solid #dfe7ee;
+    border-top: 1px solid var(--brand-line);
     min-height: 0;
   }
   .neuro-list-labels {
@@ -2392,7 +2391,7 @@ body:has(.brand-site) {
     padding: 28px 24px;
   }
   .neuro-role-detail h3 {
-    font-size: 25px;
+    font-size: 24px;
   }
   .neuro-role-buttons {
     width: 100%;
@@ -2408,11 +2407,11 @@ body:has(.brand-site) {
 }
 @media (max-width: 359px) {
   .brand-wordmark {
-    font-size: 19px;
+    font-size: 22px;
   }
   .agency-hero h1,
   .neuro-hero h1 {
-    font-size: 34px;
+    font-size: 32px;
   }
   .agency-principles {
     flex-wrap: wrap;

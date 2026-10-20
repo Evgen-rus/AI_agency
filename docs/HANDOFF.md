@@ -17,7 +17,19 @@
 
 Node.js 24 from the project root: `npm ci`, `npm run dev`, `npm run typecheck`, `npm run build`, `npm run preview`, `npm run check`, `npm run format`, `npm run test:ui`.
 
-`npm run test:ui` runs `scripts/check-brand.mjs` against a running server (default `http://127.0.0.1:5173`, override with `PREVIEW_URL`, browser with `IMPECCABLE_BROWSER`). It covers both pages at 320, 390, 768, 1024, 1280, 1440 and 1536 px: headings, anchors, keyboard menu and Escape, the NeuroROP demo and roles, FAQ, validation and escaped draft, no writes or storage, clean reload and reduced motion. It also checks the root redirect with query and hash and replaced history, that unknown and removed paths show the 404 without either page, that neither page links to removed routes, and that the removed entries and concept bundles are absent from `dist/`.
+Build and preview in one PowerShell window, then run the browser checks from a second window:
+
+```powershell
+npm run build
+npm run preview
+```
+
+```powershell
+$env:PREVIEW_URL = 'http://127.0.0.1:4173'
+npm run test:ui
+```
+
+Use the address Vite prints if the port differs. `PREVIEW_URL` must be a local host; the script rejects public addresses. `npm run test:ui` runs `scripts/check-brand.mjs` against that server (browser override: `IMPECCABLE_BROWSER`; output override: `UI_OUTPUT_DIR`, default `.opencode-lab/maintenance-fixes-2026-10-20/ui`). It covers both pages at 320, 390, 768, 1024, 1280, 1440 and 1536 px: headings, local and cross-page anchors, keyboard menu and Escape, the NeuroROP demo and roles, FAQ, validation and escaped draft, clean reload and reduced motion. It adds one 1600 px layout check per page, an ordinary-motion check that waits for the animation to finish, and a form guard for GET URLs, fetch/XHR/beacon/WebSocket channels, visible cookies, localStorage, sessionStorage and IndexedDB; the guard is bounded to this Chromium run, not a general security audit. It also checks the root redirect with query and hash and replaced history, that unknown and removed paths show the 404 without either page, that neither page links to removed routes, that the three HTML entries and their emitted assets exist, that the font license is copied, and that the removed entries and concept bundles are absent from `dist/`.
 
 ## Publication
 
