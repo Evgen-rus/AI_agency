@@ -1,0 +1,5 @@
+# Preserve the line endings recorded by the My-advisor installer.
+/AGENTS.md text eol=crlf
+/.agents/skills/my-advisor/SKILL.md text eol=lf
+/.codex/agents/my-advisor.toml text eol=lf
+/.my-advisor.json text eol=lf

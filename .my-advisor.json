@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "package": "my-advisor",
+  "files": {
+    ".agents/skills/my-advisor/SKILL.md": "1278ecbc41833487a525c39865fa9fd4a91ce17c71726f303b6c0f8039d8e7b1",
+    ".codex/agents/my-advisor.toml": "00dc77af24525f21d7d3fbc98a070a0d613ff24b207dbcc468178f060f1424b0"
+  },
+  "directories": [
+    ".codex",
+    ".codex/agents",
+    ".agents/skills/my-advisor"
+  ],
+  "guidance": {
+    "original": "6ea270cc9c3986db517c808c44f8df02926348c5df9ff6526a6e204e8641482c",
+    "block": "3e3c3f938858d3f9879ac44c4e4af0d1b61d1d5a6eb4279137d1d61cccc0b91f",
+    "newline": "\r\n",
+    "padding": 1
+  }
+}
