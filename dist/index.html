@@ -262,29 +262,28 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
 
 <section id="start" class="meeting-contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <h2 id="contact-title">С чего может начаться обсуждение</h2>
-    <p class="lede">Два примера того, как можно рассказать о ручной работе или процессе, который регулярно застревает.</p>
-    <div class="meeting-channel-grid">
-      <article class="meeting-channel">
-        <h3>Голосовой разговор</h3>
-        <p>Как могло бы начаться обсуждение ручного сбора отчётов.</p>
-        <details>
-          <summary>Пример голосового разговора</summary>
-          <p>«Мы каждую неделю вручную собираем отчёт из трёх таблиц».</p>
-          <p>Помощник уточняет, какие данные нужны и кто проверяет результат.</p>
-        </details>
-      </article>
-      <article class="meeting-channel">
-        <h3>Переписка</h3>
-        <p>Что помощник мог бы уточнить перед повторной обработкой заявок.</p>
-        <details>
-          <summary>Пример переписки</summary>
-          <p>«Можно ли вернуть в работу заявки из старой базы?»</p>
-          <p>Помощник спрашивает, откуда поступали заявки и кто сейчас с ними работает.</p>
-        </details>
-      </article>
+    <h2 id="contact-title">Расскажите, что хотите упростить</h2>
+    <p class="lede">Скоро здесь можно будет обсудить свою задачу с ИИ-помощником.</p>
+    <div class="start-actions">
+      <div>
+        <button type="button" class="start-button" aria-controls="start-chat-status" data-message="Чат пока не подключён">Написать о задаче</button>
+        <p id="start-chat-status" class="start-status" role="status"></p>
+      </div>
+      <div>
+        <button type="button" class="start-button" aria-controls="start-voice-status" data-message="Голосовой разговор пока не подключён">Рассказать голосом</button>
+        <p id="start-voice-status" class="start-status" role="status"></p>
+      </div>
     </div>
+    <p class="start-soon">Скоро</p>
   </div>
+  <script>
+    for (const button of document.querySelectorAll('#start .start-button')) {
+      const status = document.getElementById(button.getAttribute('aria-controls'));
+      button.addEventListener('click', () => {
+        status.textContent = button.dataset.message;
+      });
+    }
+  </script>
 </section>
 </main><footer><div class="wrap footer-inner"><a class="brand" href="#">ЛидгенБюро</a><span>ИИ и автоматизация для бизнеса</span></div></footer><script>
 const leadForm = document.getElementById('lead-form');

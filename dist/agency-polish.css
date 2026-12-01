@@ -448,13 +448,11 @@ main > .meeting-hero > .hero-grid {
   font-weight: 700;
 }
 
-.approach-timeline h3,
-.meeting-channel h3 {
+.approach-timeline h3 {
   margin-bottom: .35rem;
 }
 
-.approach-timeline p,
-.meeting-channel p {
+.approach-timeline p {
   margin: 0;
   color: var(--muted);
 }
@@ -463,19 +461,12 @@ main > .meeting-hero > .hero-grid {
   background: #f5f8ff;
 }
 
-.meeting-channel-grid {
+#start .start-actions {
   display: grid;
+  max-width: 32rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
-  gap: clamp(12px, 2vw, 24px);
-}
-
-.meeting-channel {
-  min-width: 0;
-  padding: clamp(14px, 2.2vw, 24px);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--paper);
+  gap: 12px;
 }
 
 .meeting-faq {
@@ -487,25 +478,22 @@ main > .meeting-hero > .hero-grid {
 
 .meeting-faq h2 { margin: 0; }
 
-.meeting-faq details,
-.meeting-channel details {
+.meeting-faq details {
   padding: 0;
 }
 
-.meeting-faq summary,
-.meeting-channel summary {
+.meeting-faq summary {
   min-height: 44px;
   padding: .65rem 0;
   font-size: 1rem;
 }
 
-.meeting-faq details p,
-.meeting-channel details p {
+.meeting-faq details p {
   margin: 0 0 .75rem;
 }
 
 .meeting-faq summary:focus-visible,
-.meeting-channel summary:focus-visible {
+#start .start-button:focus-visible {
   outline: 2px solid #204eab;
   outline-offset: 3px;
 }
@@ -514,17 +502,41 @@ main > .meeting-hero > .hero-grid {
   background: #eaf3ff;
 }
 
-.meeting-channel details {
-  margin-top: .9rem;
+#start .start-button {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: .65rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  color: #204eab;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
 }
 
-.meeting-channel summary {
-  color: #204eab;
+#start .start-button:hover {
+  background: #f5f8ff;
+}
+
+#start .start-status {
+  margin: 0;
+  color: var(--muted);
+}
+
+#start .start-status:not(:empty) {
+  margin-top: .45rem;
+}
+
+#start .start-soon {
+  margin: .85rem 0 0;
+  color: var(--muted);
 }
 
 @media (max-width: 760px) {
   .meeting-faq,
-  .meeting-channel-grid {
+  #start .start-actions {
     grid-template-columns: minmax(0, 1fr);
   }
 }
