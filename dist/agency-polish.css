@@ -503,10 +503,13 @@ main > .meeting-hero > .hero-grid {
 }
 
 #start .start-button {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
   width: 100%;
   min-height: 48px;
-  padding: .65rem 1rem;
+  padding: .5rem 1rem;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--paper);
@@ -514,10 +517,21 @@ main > .meeting-hero > .hero-grid {
   cursor: pointer;
   font: inherit;
   font-weight: 600;
+  -webkit-tap-highlight-color: #204eab26;
 }
 
 #start .start-button:hover {
   background: #f5f8ff;
+}
+
+#start .start-button svg {
+  box-sizing: border-box;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  padding: 5px;
+  border-radius: 9px;
+  background: #e7effc;
 }
 
 #start .start-status {

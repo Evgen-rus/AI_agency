@@ -266,11 +266,23 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
     <p class="lede">Скоро здесь можно будет обсудить свою задачу с ИИ-помощником.</p>
     <div class="start-actions">
       <div>
-        <button type="button" class="start-button" aria-controls="start-chat-status" data-message="Чат пока не подключён">Написать о задаче</button>
+        <button type="button" class="start-button" aria-controls="start-chat-status" data-message="Чат пока не подключён">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-5 3v-4a2 2 0 0 1-1-1.7V7a2 2 0 0 1 2-2Z"/>
+            <path d="M8 9h8m-8 4h5"/>
+          </svg>
+          <span>Написать о задаче</span>
+        </button>
         <p id="start-chat-status" class="start-status" role="status"></p>
       </div>
       <div>
-        <button type="button" class="start-button" aria-controls="start-voice-status" data-message="Голосовой разговор пока не подключён">Рассказать голосом</button>
+        <button type="button" class="start-button" aria-controls="start-voice-status" data-message="Голосовой разговор пока не подключён">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="9" y="3" width="6" height="12" rx="3"/>
+            <path d="M6 11v1a6 6 0 0 0 12 0v-1m-6 7v3m-3 0h6"/>
+          </svg>
+          <span>Рассказать голосом</span>
+        </button>
         <p id="start-voice-status" class="start-status" role="status"></p>
       </div>
     </div>
