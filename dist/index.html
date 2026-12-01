@@ -9,7 +9,7 @@ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}header{background
 
 :root{--ink:#111624;--paper:#fff;--lime:#e7f1ff;--line:#dce6f4;--muted:#536077;--blue:#2459c4}
 body{background:#fff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
-header{position:sticky;top:0;z-index:10;background:#fffffff0;border:0;backdrop-filter:blur(18px);transition:box-shadow .35s,background .35s}header.scrolled{background:#ffffffe6;box-shadow:0 9px 32px #162d5c14}
+header{position:sticky;top:0;z-index:10;background:#fff;border:0;transition:box-shadow .35s}header.scrolled{box-shadow:0 9px 32px #162d5c14}
 nav .links{color:#43506a}nav .mini,.brand b{color:#2459c4}nav .mini{background:#2459c4;color:white;padding:11px 20px}
 section{padding:clamp(76px,10vw,148px) 0}.hero{text-align:center;background:radial-gradient(ellipse at 50% 98%,#e9f2ff 0%,#f7faff 45%,#fff 80%);padding:clamp(94px,13vw,170px) 0 28px}.hero-grid{display:block}.hero .eyebrow,.eyebrow{color:#28529a}.hero h1{font-weight:500;max-width:17ch;font-size:clamp(47px,7.4vw,95px);letter-spacing:-.064em;line-height:1.035;text-wrap:balance;margin:0 auto 30px}.hero h1 em{color:#1c4caa}.hero .lede{font-size:clamp(20px,2.4vw,28px);max-width:42ch;margin-inline:auto;line-height:1.42;color:#364764;text-wrap:balance}.hero .small{margin:23px auto 0;color:#586881}.hero .actions{justify-content:center;margin-top:35px}
 .hero .btn:first-child{background:linear-gradient(white,white) padding-box,linear-gradient(110deg,#2459c4,#92c9f3,#a9ade7) border-box!important;border:1.5px solid transparent;color:#163976!important;padding:14px 22px}.hero .secondary{background:transparent!important;border-color:#c4d4ed;color:#244682!important}.hero-bottom{justify-content:center;text-align:center;gap:clamp(14px,3vw,44px);color:#49638a;border-color:#d5e3f7;margin-top:clamp(57px,8.8vw,114px)}.hero-bottom span:first-child{color:#22509b}
@@ -21,14 +21,14 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
 .experience{background:linear-gradient(155deg,#f9fcff,#edf4ff);color:var(--ink)}.experience .lede,.experience .split>div:last-child>p:last-child{color:var(--muted)}.crm{background:linear-gradient(145deg,#425d95,#1d3766)}.wave{stroke:#afd3ff}.bubble{background:#3a63a4;color:#fff!important}.sally{background:#edf0fd}.q{background:#e9f4ff}.rick{background:#ecf4ff}.ui-next{background:#e9f1ff;color:#365c9c}.showcase{box-shadow:0 13px 30px #284a7910}
 .rick-case{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;margin-top:54px;border-top:1px solid #d2def2;padding-top:33px}.rick-case h3{font-weight:550;font-size:clamp(28px,3.7vw,43px)}.rick-case p:not(.eyebrow){color:var(--muted);max-width:47ch}.rick-demo{padding:23px;border:1px solid #d7e4f7;border-radius:23px;background:#fff;box-shadow:0 13px 30px #284a7910}.rick-demo p{font-size:14px;font-weight:650;margin-bottom:13px}.rick-demo ol{padding-left:1.6rem;margin:0 0 13px;display:grid;gap:6px}.rick-demo li{padding:6px 10px;background:#eef4ff;border-radius:9px;transition:transform .28s,background .28s,color .28s}.rick-demo li.hot{background:#2459c4;color:#fff;transform:translateX(4px)}.rick-demo button{border:1px solid #c9d9ef;background:white;color:#23477f;border-radius:30px;padding:7px 13px;font-size:14px}.rick-demo button:hover{background:#edf4ff}.visual-caption{margin-top:22px}
 .form textarea{border-color:#bbcee9}.form{box-shadow:0 13px 33px #264b8012}footer{background:#142443}
-.reveal-ready .reveal-piece{opacity:0;transform:translateY(14px)}.reveal-ready .reveal-piece.revealed{opacity:1;transform:none;transition:opacity .66s cubic-bezier(.22,.7,.24,1),transform .66s cubic-bezier(.22,.7,.24,1)}
+.reveal-ready .reveal-piece{transform:translateY(8px)}.reveal-ready .reveal-piece.revealed{transform:none;transition:transform .55s cubic-bezier(.22,.7,.24,1)}
 @media(min-width:851px){.feature-row .showcase:nth-child(2){margin-top:24px}.support-row .showcase:nth-child(2){margin-top:20px}}
 @media(max-width:850px){.hero-bottom{display:flex;justify-content:center}.rick-case{grid-template-columns:1fr;gap:12px}}
 @media(max-width:580px){.hero{padding-top:70px}.hero h1{font-size:clamp(40px,11.4vw,60px)}.hero h1 br{display:none}.hero .actions .btn{flex-grow:0}.hero-bottom{margin-top:53px;row-gap:7px}.story-preview{margin-bottom:33px}.rick-demo{padding:18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal-ready .reveal-piece{opacity:1;transform:none}.rick-demo li.hot{transform:none}}
 </style><link rel="stylesheet" href="motion.css?v=approved1"><link rel="stylesheet" href="practice.css"><script src="motion.js" defer></script><link rel="stylesheet" href="agency-polish.css"><script src="product-motion.js" defer></script></head><body><a class="skip" href="#main">К содержанию</a><header><nav class="wrap"><a class="brand" href="#">Лидген<b>Бюро</b></a>
 <button class="section-menu-toggle" id="section-menu-toggle" type="button" aria-controls="section-menu" aria-expanded="false" hidden>Разделы</button>
-<div class="links" id="section-menu"><a href="#approach">Как работаем</a><a href="#practice">Наш опыт</a><a href="#experience">Продукты</a><a href="#cases">Кейсы</a></div><a class="mini" href="#lead-form">Демо формы</a></nav></header><main id="main">
+<div class="links" id="section-menu"><a href="#practice">Наш опыт</a><a href="#experience">Продукты</a><a href="#cases">Кейсы</a><a href="#approach">Как работаем</a></div><a class="mini" href="#lead-form">Демо формы</a></nav></header><main id="main">
 <div class="hero meeting-hero" id="intro">
   <div class="wrap hero-grid">
     <div class="hero-copy">
@@ -42,18 +42,19 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
         <li>Отчёт собирают из трёх таблиц</li>
         <li>После встречи забыли, кто и что обещал</li>
       </ul>
+      <a class="hero-cases-link" href="#cases">Посмотреть кейсы</a>
     </div>
-    <div class="form lead-form" id="lead-form" role="form" aria-labelledby="lead-title">
-      <h2 id="lead-title">Обсудим вашу задачу</h2>
+    <form class="form lead-form" id="lead-form" aria-labelledby="lead-title">
+      <h2 id="lead-title">Пример формы для заявки</h2>
       <p class="lead-reassurance" id="lead-demo-info">Это демо. Используйте вымышленные имя и телефон.</p>
       <label for="lead-name">Имя</label>
       <input id="lead-name" type="text" autocomplete="off" placeholder="Например, Анна" aria-describedby="lead-demo-info" required>
       <label for="lead-phone">Телефон</label>
-      <input id="lead-phone" type="tel" autocomplete="off" placeholder="+7 (000) 000-00-00" aria-describedby="lead-demo-info" required>
-      <button class="btn" type="button" id="lead-preview" aria-describedby="lead-disclosure">Обсудить задачу</button>
+      <input id="lead-phone" type="tel" autocomplete="off" placeholder="+7 (000) 000-00-00" aria-describedby="lead-demo-info" pattern="\+?(?:[\s\(\)\-]*[0-9]){10,11}[\s\(\)\-]*" title="Введите 10 или 11 цифр. Можно использовать плюс, пробелы, скобки и дефисы." required>
+      <button class="btn" type="button" id="lead-preview" aria-describedby="lead-disclosure">Проверить форму</button>
       <p class="lead-disclosure" id="lead-disclosure">Данные не отправляются.</p>
       <p class="lead-status" id="lead-status" role="status"></p>
-    </div>
+    </form>
   </div>
 </div>
 <section id="problem" aria-labelledby="problem-title">
@@ -88,8 +89,8 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
           <p>Данные приходилось разносить по клиентам, а отчёты собирать вручную.</p>
         </li>
         <li>
-          <h3>Обучили команду</h3>
-          <p>Сделали свой личный кабинет для клиентов и сотрудников.</p>
+          <h3>Обучили команду и сделали свой кабинет</h3>
+          <p>Сначала отправили сотрудников на обучение, потом сами собрали кабинет для команды и клиентов.</p>
         </li>
         <li>
           <h3>Убрали часть ручной работы</h3>
@@ -108,63 +109,73 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
   </div>
 </section>
 <section class="experience" id="experience"><div class="wrap"><div class="product-gallery"><div class="split gallery-aside"><div><h2>Пять продуктов, которыми мы пользуемся сами</h2></div><div><p class="lede">Сделали их под свои задачи. Перед запуском настраиваем под то, как работает ваша команда.</p></div></div><div id="products" class="showcases" aria-label="Работающие продукты"><div class="feature-row"><article class="showcase call" id="product-zvonar"><div class="tile-head"><span class="tile-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a13 13 0 0 0 5 5l2-3 5 2v4c0 1-1 2-3 1C10 19 5 14 4 7c-1-2 0-3 1-3z"/></svg></span><span class="tile-label">Рабочий продукт</span></div><h3>Звонарь</h3><p class="product-role">ИИ-оператор для телефонных разговоров</p><p>Пропущенные заявки, холодный обзвон и возврат старой базы. Звонит по согласованному сценарию и передаёт менеджеру тех, кто подтвердил интерес.</p><div class="visual"><div class="demo-top">Фрагмент сценария звонка</div><svg viewBox="0 0 300 70" class="wave" role="presentation" preserveAspectRatio="none"><line x1="4" x2="4" y1="31.5" y2="38.5" vector-effect="non-scaling-stroke"/><line x1="11" x2="11" y1="29.0" y2="41.0" vector-effect="non-scaling-stroke"/><line x1="18" x2="18" y1="26.0" y2="44.0" vector-effect="non-scaling-stroke"/><line x1="25" x2="25" y1="22.0" y2="48.0" vector-effect="non-scaling-stroke"/><line x1="32" x2="32" y1="15.0" y2="55.0" vector-effect="non-scaling-stroke"/><line x1="39" x2="39" y1="25.0" y2="45.0" vector-effect="non-scaling-stroke"/><line x1="46" x2="46" y1="8.5" y2="61.5" vector-effect="non-scaling-stroke"/><line x1="53" x2="53" y1="17.5" y2="52.5" vector-effect="non-scaling-stroke"/><line x1="60" x2="60" y1="28.0" y2="42.0" vector-effect="non-scaling-stroke"/><line x1="67" x2="67" y1="20.5" y2="49.5" vector-effect="non-scaling-stroke"/><line x1="74" x2="74" y1="13.5" y2="56.5" vector-effect="non-scaling-stroke"/><line x1="81" x2="81" y1="5.5" y2="64.5" vector-effect="non-scaling-stroke"/><line x1="88" x2="88" y1="18.0" y2="52.0" vector-effect="non-scaling-stroke"/><line x1="95" x2="95" y1="23.0" y2="47.0" vector-effect="non-scaling-stroke"/><line x1="102" x2="102" y1="26.5" y2="43.5" vector-effect="non-scaling-stroke"/><line x1="109" x2="109" y1="18.5" y2="51.5" vector-effect="non-scaling-stroke"/><line x1="116" x2="116" y1="10.5" y2="59.5" vector-effect="non-scaling-stroke"/><line x1="123" x2="123" y1="7.0" y2="63.0" vector-effect="non-scaling-stroke"/><line x1="130" x2="130" y1="20.5" y2="49.5" vector-effect="non-scaling-stroke"/><line x1="137" x2="137" y1="26.0" y2="44.0" vector-effect="non-scaling-stroke"/><line x1="144" x2="144" y1="15.0" y2="55.0" vector-effect="non-scaling-stroke"/><line x1="151" x2="151" y1="11.5" y2="58.5" vector-effect="non-scaling-stroke"/><line x1="158" x2="158" y1="17.5" y2="52.5" vector-effect="non-scaling-stroke"/><line x1="165" x2="165" y1="4.5" y2="65.5" vector-effect="non-scaling-stroke"/><line x1="172" x2="172" y1="25.5" y2="44.5" vector-effect="non-scaling-stroke"/><line x1="179" x2="179" y1="17.5" y2="52.5" vector-effect="non-scaling-stroke"/><line x1="186" x2="186" y1="24.0" y2="46.0" vector-effect="non-scaling-stroke"/><line x1="193" x2="193" y1="13.5" y2="56.5" vector-effect="non-scaling-stroke"/><line x1="200" x2="200" y1="7.5" y2="62.5" vector-effect="non-scaling-stroke"/><line x1="207" x2="207" y1="24.5" y2="45.5" vector-effect="non-scaling-stroke"/><line x1="214" x2="214" y1="30.5" y2="39.5" vector-effect="non-scaling-stroke"/><line x1="221" x2="221" y1="26.5" y2="43.5" vector-effect="non-scaling-stroke"/><line x1="228" x2="228" y1="16.5" y2="53.5" vector-effect="non-scaling-stroke"/><line x1="235" x2="235" y1="8.0" y2="62.0" vector-effect="non-scaling-stroke"/><line x1="242" x2="242" y1="21.5" y2="48.5" vector-effect="non-scaling-stroke"/><line x1="249" x2="249" y1="25.0" y2="45.0" vector-effect="non-scaling-stroke"/><line x1="256" x2="256" y1="29.5" y2="40.5" vector-effect="non-scaling-stroke"/><line x1="263" x2="263" y1="21.0" y2="49.0" vector-effect="non-scaling-stroke"/><line x1="270" x2="270" y1="11.5" y2="58.5" vector-effect="non-scaling-stroke"/><line x1="277" x2="277" y1="21.5" y2="48.5" vector-effect="non-scaling-stroke"/><line x1="284" x2="284" y1="27.5" y2="42.5" vector-effect="non-scaling-stroke"/><line x1="291" x2="291" y1="31.5" y2="38.5" vector-effect="non-scaling-stroke"/></svg><div class="bubble">Запрос ещё актуален?</div><div class="product-preview" id="preview-zvonar" hidden><div class="preview-track" aria-hidden="true"><i></i><i></i><i></i></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4H5c-1 0-2 1-1 3 2 6 6 10 12 12 2 1 3 0 3-1v-2l-5-2-1.4 2A11 11 0 0 1 8 10.4L10 9 7 4z"/></svg></span><div class="preview-copy"><span class="preview-label">НЕ ОТВЕТИЛ</span><strong>Повторный звонок</strong></div></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l2-5 3 10 3-12 2 8h6"/></svg></span><div class="preview-copy"><span class="preview-label">КЛИЕНТ</span><strong>Да, установка ещё нужна</strong></div></div><div class="preview-beat preview-outcome"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v2"/></svg></span><div class="preview-copy"><span class="preview-label">МЕНЕДЖЕРУ</span><strong>Контакт и итог разговора</strong></div></div></div></div><button type="button" class="product-replay" aria-controls="preview-zvonar"><span class="replay-icon" aria-hidden="true"></span> Показать в работе</button></article><article class="showcase q" id="product-q"><div class="tile-head"><span class="tile-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15 15 4 4"/></svg></span><span class="tile-label">Рабочий продукт</span></div><h3>Q</h3><p class="product-role">Помощник на встречах и звонках</p><p>Во время встречи или звонка подсказывает, что спросить, как ответить на возражение и о чём договориться дальше. После разговора фиксирует договорённости.</p><div class="visual"><div class="mini-ui"><div class="demo-top">Итоги встречи</div><div class="ui-row"><strong>Что решили</strong><span class="pill">Зафиксировано</span></div><div class="ui-row"><strong>Что осталось уточнить</strong></div></div><div class="product-preview" id="preview-q" hidden><div class="preview-track" aria-hidden="true"><i></i><i></i><i></i></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-8l-5 4v-4H4zM7 9h10m-10 3h6"/></svg></span><div class="preview-copy"><span class="preview-label">КЛИЕНТ</span><strong>У нас уже есть поставщик</strong></div></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1.2 5 3 7 9 9-6 2-7.8 4-9 9-1.2-5-3-7-9-9 6-2 7.8-4 9-9z"/></svg></span><div class="preview-copy"><span class="preview-label">ПОДСКАЗКА Q</span><strong>Когда вам был бы полезен запасной?</strong></div></div><div class="preview-beat preview-outcome"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><div class="preview-copy"><span class="preview-label">СЛЕДУЮЩИЙ ШАГ</span><strong>Договориться о тестовой поставке</strong></div></div></div></div><button type="button" class="product-replay" aria-controls="preview-q"><span class="replay-icon" aria-hidden="true"></span> Показать в работе</button></article></div><div class="support-row"><article class="showcase sally" id="product-sally"><div class="tile-head"><span class="tile-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4V5Z"/><path d="M8 9h8m-8 3h5"/></svg></span><span class="tile-label">Рабочий продукт</span></div><h3>Sally</h3><p class="product-role">Помощник менеджера между разговорами</p><p>Помнит историю сделки между разговорами. Помогает подготовить ответ, выбрать следующий шаг и не забыть об обещанном.</p><div class="visual"><div class="mini-ui"><div class="demo-top">Следующий шаг</div><div class="ui-row"><strong>Уточнить, кто согласует договор</strong></div></div><div class="product-preview" id="preview-sally" hidden><div class="preview-track" aria-hidden="true"><i></i><i></i><i></i></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6zM9 9h6m-6 4h6m-6 4h3"/></svg></span><div class="preview-copy"><span class="preview-label">ИСТОРИЯ СДЕЛКИ</span><strong>Клиент ждёт согласования</strong></div></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V4m0 1c5-4 9 4 14 0v10c-5 4-9-4-14 0"/></svg></span><div class="preview-copy"><span class="preview-label">СЛЕДУЮЩИЙ ШАГ</span><strong>Уточнить, кто согласует договор</strong></div></div><div class="preview-beat preview-outcome"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div class="preview-copy"><span class="preview-label">НАПОМИНАНИЕ</span><strong>Вернуться к клиенту в четверг</strong></div></div></div></div><button type="button" class="product-replay" aria-controls="preview-sally"><span class="replay-icon" aria-hidden="true"></span> Показать в работе</button></article><article class="showcase crm" id="product-neuro"><div class="tile-head"><span class="tile-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M7 15v-4m5 4V6m5 9V9"/></svg></span><span class="tile-label">Рабочий продукт</span></div><h3>НейроРОП</h3><p class="product-role">Помощник руководителя отдела продаж</p><p>Разбирает сделки из Битрикс24 и показывает руководителю, где они застряли, почему и что обсудить с менеджером.</p><div class="visual"><div class="mini-ui"><div class="demo-top">Контроль сделок </div><div class="ui-row"><strong>КП отправлено</strong><span class="pill">Нет следующего шага</span></div><div class="ui-next">Согласовать дату обсуждения</div></div><div class="product-preview" id="preview-neuro" hidden><div class="preview-track" aria-hidden="true"><i></i><i></i><i></i></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6zM9 9h6m-6 4h6m-6 4h3"/></svg></span><div class="preview-copy"><span class="preview-label">СДЕЛКА</span><strong>КП отправлено</strong></div></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div class="preview-copy"><span class="preview-label">ГДЕ ЗАСТРЯЛА</span><strong>Нет даты следующего контакта</strong></div></div><div class="preview-beat preview-outcome"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><div class="preview-copy"><span class="preview-label">ЧТО СДЕЛАТЬ</span><strong>Согласовать дату обсуждения</strong></div></div></div></div><button type="button" class="product-replay" aria-controls="preview-neuro"><span class="replay-icon" aria-hidden="true"></span> Показать в работе</button></article><article class="showcase rick" id="product-rick"><div class="tile-head"><span class="tile-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H8l-4 3z"/><path d="m8 11 2 2 5-5"/></svg></span><span class="tile-label">Рабочий продукт</span></div><h3>Рик</h3><p class="product-role">Помощник в рабочих чатах</p><p>Разбирает рабочие чаты и помогает не терять вопросы, ответы и задачи. Готовит черновики и напоминает о поставленных задачах.</p><div class="visual"><div class="mini-ui"><div class="demo-top">Рабочий чат</div><div class="ui-row"><strong>Обещали вернуться с ответом</strong></div><div class="ui-next">Ожидается подтверждение</div></div><div class="product-preview" id="preview-rick" hidden><div class="preview-track" aria-hidden="true"><i></i><i></i><i></i></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-8l-5 4v-4H4zM7 9h10m-10 3h6"/></svg></span><div class="preview-copy"><span class="preview-label">РАБОЧИЙ ЧАТ</span><strong>Обещали вернуться с ответом</strong></div></div><div class="preview-beat"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><div class="preview-copy"><span class="preview-label">РИК</span><strong>Подготовил черновик ответа</strong></div></div><div class="preview-beat preview-outcome"><span class="preview-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><div class="preview-copy"><span class="preview-label">ДАЛЬШЕ</span><strong>Проверить и отправить</strong></div></div></div></div><button type="button" class="product-replay" aria-controls="preview-rick"><span class="replay-icon" aria-hidden="true"></span> Показать в работе</button></article></div></div></div></div></section>
-<section class="story client-spotlight agency-case" id="cases" aria-labelledby="case-gbo-title">
+<section class="client-results" id="cases" aria-labelledby="client-results-title">
   <div class="wrap">
-    <div class="case-intro">
-      <h2 id="case-gbo-title">4 успешных исхода из старой базы за первые две недели</h2>
-      <p class="case-lead">С июня у сервиса накопилось около 4 500 заявок на установку ГБО. В ноябре Звонарь начал обзванивать базу. За первые две недели, с 17 по 29 ноября, он передал менеджерам 111 клиентов, которые подтвердили интерес к установке. Из них 34 дошли до записи. В отчёте отметили 4 успешных исхода — две сделки и две активации карты.</p>
-    </div>
-    <dl class="case-metrics" aria-label="Результаты обзвона за 17–29 ноября">
-      <div><dt>клиентов подтвердили интерес</dt><dd>111</dd></div>
-      <div><dt>записи на установку</dt><dd>34</dd></div>
-      <div><dt>успешных исхода</dt><dd>4</dd></div>
-    </dl>
-    <p class="case-result">Звонарь мог передавать больше контактов. По просьбе отдела продаж мы ограничили поток, чтобы менеджеры успевали связаться с каждым заинтересованным клиентом. Обзвон остальной базы продолжается.</p>
+    <h2 id="client-results-title">Результаты у клиентов</h2>
   </div>
-</section>
-<section class="story client-spotlight agency-case" id="examples" aria-labelledby="case-sally-title">
-  <div class="wrap case-columns">
-    <div class="case-intro">
-      <h2 id="case-sally-title">4 сделки на 15 млн ₽ за две недели без интеграции с CRM</h2>
-      <p>Менеджер продавал оборудование для маркировки и вёл сделки в Telegram. После разговоров он отправлял Sally голосовые сообщения, записи звонков и документы. Перед следующим контактом менеджер сразу видел, о чём договорились, чего ждут от клиента и когда пора вернуться к разговору. За две недели он закрыл 4 сделки, по которым поступило 15 млн ₽.</p>
-      <p class="case-outcome"><strong>Примерно вдвое</strong> меньше времени на разбор сделок и выбор следующего шага, по оценке команды.</p>
-    </div>
-    <figure class="case-handoff case-chat" aria-labelledby="case-chat-caption">
-      <h3>Sally</h3>
-      <div class="case-chat-message case-chat-message--voice">
-        <strong>Менеджер · запись звонка</strong>
-        <p>Клиент уточнил, какие модели оборудования ему нужны.</p>
+  <section class="story client-spotlight agency-case" aria-labelledby="case-gbo-title">
+    <div class="wrap">
+      <div class="case-intro">
+        <p class="case-product">Звонарь</p>
+        <h3 class="case-title" id="case-gbo-title">111 клиентов из старой базы подтвердили интерес за две недели</h3>
+        <p class="case-lead">С июня у сервиса накопилось около 4 500 заявок на установку ГБО. С 17 по 29 ноября Звонарь обзвонил 1 163 номера из этой базы, уточнил, кому ещё нужна установка, и передал менеджерам контакты тех, кто подтвердил интерес.</p>
       </div>
-      <div class="case-chat-message">
-        <strong>Sally</strong>
-        <p>Уточнить модели аппликаторов и убрать конвейер из предложения.</p>
+      <dl class="case-metrics" aria-label="Результаты обзвона за 17–29 ноября">
+        <div><dt>контактов передали менеджерам</dt><dd>111</dd></div>
+        <div><dt>клиента дошли до записи на установку</dt><dd>34</dd></div>
+      </dl>
+      <p class="case-result">По итогам обзвона поступили 4 оплаты.</p>
+      <p class="case-followup">Звонарь мог передавать больше контактов. По просьбе отдела продаж мы ограничили поток, чтобы менеджеры успевали связаться с каждым заинтересованным клиентом. Обзвон остальной базы продолжается.</p>
+    </div>
+  </section>
+  <section class="story client-spotlight agency-case" id="examples" aria-labelledby="case-sally-title">
+    <div class="wrap case-columns">
+      <div class="case-intro">
+        <p class="case-product">Sally</p>
+        <h3 class="case-title" id="case-sally-title">4 сделки на 15 млн ₽ за две недели без интеграции с CRM</h3>
+        <p>Менеджер продавал оборудование для маркировки и вёл сделки в Telegram. После разговоров он отправлял Sally голосовые сообщения, записи звонков и документы. Перед следующим контактом менеджер сразу видел, о чём договорились, чего ждут от клиента и когда пора вернуться к разговору. За две недели он закрыл 4 сделки, по которым поступило 15 млн ₽.</p>
+        <p class="case-outcome"><strong>Примерно вдвое</strong> меньше времени на разбор сделок и выбор следующего шага, по оценке команды.</p>
       </div>
-      <figcaption class="case-foot" id="case-chat-caption">Пример по материалам сделки. Реплики пересказаны.</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="story client-spotlight agency-case" id="sales-review" aria-labelledby="case-neuro-title">
-  <div class="wrap">
-    <div class="case-intro">
-      <h2 id="case-neuro-title">За час нашли 90 заявок, которые не довели до конца</h2>
-      <p class="case-lead">НейроРОП проверил 300 заявок и нашёл 90, до которых менеджеры не дошли или которые закрыли слишком рано. Команда вернула в работу 55.</p>
+      <figure class="case-chat" aria-labelledby="case-chat-caption">
+        <div class="case-chat-title">Sally</div>
+        <div class="case-chat-body">
+          <div class="case-chat-message case-chat-message--voice">
+            <strong>Менеджер · запись звонка</strong>
+            <p>Клиент уточнил, какие модели оборудования ему нужны.</p>
+          </div>
+          <div class="case-chat-message">
+            <strong>Sally</strong>
+            <p>Уточнить модели аппликаторов и убрать конвейер из предложения.</p>
+          </div>
+        </div>
+        <figcaption class="case-foot" id="case-chat-caption">Пример по материалам сделки. Реплики пересказаны.</figcaption>
+      </figure>
     </div>
-    <div class="case-beats">
-      <article class="case-beat">
-        <h3>Где терялись заявки</h3>
-        <p>Часть заявок закрывали после одной-двух попыток дозвона или переводили в неподходящую воронку.</p>
-      </article>
-      <article class="case-beat">
-        <h3>Что проверил НейроРОП</h3>
-        <p>Сверил историю обработки и отметил заявки, с которыми стоило связаться повторно.</p>
-      </article>
-      <article class="case-beat">
-        <h3>Что получил руководитель</h3>
-        <p>Список заявок для разбора с командой. Открывать сотни карточек, сверять историю и прослушивать звонки вручную не пришлось.</p>
-      </article>
+  </section>
+  <section class="story client-spotlight agency-case" id="sales-review" aria-labelledby="case-neuro-title">
+    <div class="wrap">
+      <div class="case-intro">
+        <p class="case-product">НейроРОП</p>
+        <h3 class="case-title" id="case-neuro-title">За час нашли 90 заявок, которые менеджеры закрыли слишком рано</h3>
+        <p class="case-lead">НейроРОП проверил 300 заявок. Из 90, которые закрыли слишком рано, команда вернула в работу 55. При среднем чеке около 10 млн ₽ потенциальный объём этих заявок составляет около 550 млн ₽.</p>
+      </div>
+      <div class="case-beats">
+        <article class="case-beat">
+          <h4>Где терялись заявки</h4>
+          <p>Часть заявок закрывали уже после одной-двух попыток дозвона.</p>
+        </article>
+        <article class="case-beat">
+          <h4>Что проверил НейроРОП</h4>
+          <p>Сверил историю обработки и отметил заявки, с которыми стоило связаться повторно.</p>
+        </article>
+        <article class="case-beat">
+          <h4>Что получил руководитель</h4>
+          <p>Список заявок для разбора с командой. Открывать сотни карточек, сверять историю и прослушивать звонки вручную не пришлось.</p>
+        </article>
+      </div>
+      <p class="case-estimate">Даже по 5 минут на заявку ручная проверка 300 карточек заняла бы 25 часов.</p>
     </div>
-    <p class="case-estimate">Даже по 5 минут на заявку ручная проверка 300 карточек заняла бы 25 часов.</p>
-  </div>
+  </section>
 </section>
 <section id="approach" class="meeting-approach" aria-labelledby="approach-title">
   <div class="wrap split">
@@ -177,7 +188,7 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
         <span class="approach-number" aria-hidden="true">1</span>
         <div>
           <h3>Разбираем, как вы работаете</h3>
-          <p>На встрече покажите один рабочий пример. Если задачу можно решить проще или без ИИ, скажем сразу.</p>
+          <p>На встрече покажите один рабочий пример. Если задачу можно решить проще или без ИИ, скажем сразу. После разговора сами опишем задачу и согласуем её с вами.</p>
         </div>
       </li>
       <li>
@@ -205,65 +216,42 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
   </div>
 </section>
 
-<section id="automation-ideas" class="meeting-ideas" aria-labelledby="ideas-title">
-  <div class="wrap">
-    <h2 id="ideas-title">С чего можно начать</h2>
-    <div class="meeting-idea-grid">
-      <article class="meeting-idea">
-        <div class="idea-motif" aria-hidden="true">
-          <div class="idea-window">
-            <span>Заявка из базы</span>
-            <strong>Интерес подтверждён</strong>
-          </div>
-        </div>
-        <h3>Вернуть заявки в работу</h3>
+<section id="automation-ideas" class="meeting-questions" aria-labelledby="questions-title">
+  <div class="wrap meeting-faq" id="questions">
+    <h2 id="questions-title">Частые вопросы</h2>
+    <div>
+      <details>
+        <summary>Можно ли вернуть в работу заявки из старой базы?</summary>
         <p>Уточним, кому из старой базы ещё нужна услуга, и передадим заинтересованных менеджеру.</p>
-      </article>
-      <article class="meeting-idea">
-        <div class="idea-motif idea-motif-report" aria-hidden="true">
-          <div class="idea-window">
-            <strong>Отчёт за неделю</strong>
-            <div class="idea-table"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
-        </div>
-        <h3>Собрать отчёт из нескольких таблиц</h3>
-        <p>Данные соберутся в одном месте. Команде останется проверить расхождения.</p>
-      </article>
-      <article class="meeting-idea">
-        <div class="idea-motif idea-motif-deal" aria-hidden="true">
-          <div class="idea-window">
-            <span>Следующий шаг</span>
-            <strong>Уточнить дату решения</strong>
-          </div>
-        </div>
-        <h3>Подхватить сделку после паузы</h3>
+      </details>
+      <details>
+        <summary>Можно ли автоматически собрать отчёт из нескольких таблиц?</summary>
+        <p>Да. Данные соберутся в одном месте. Команде останется проверить расхождения.</p>
+      </details>
+      <details>
+        <summary>Как подхватить сделку после паузы?</summary>
         <p>Перед звонком менеджер увидит, о чём договорились и что делать дальше.</p>
-      </article>
-    </div>
-    <div class="meeting-faq" id="questions">
-      <h3>Частые вопросы</h3>
-      <div>
-        <details open>
-          <summary>Нужно ли подключать CRM?</summary>
-          <p>Не всегда. Для некоторых задач достаточно Telegram или таблицы. Если нужно разбирать сделки из CRM, согласуем, к чему нужен доступ.</p>
-        </details>
-        <details>
-          <summary>Нужно ли сразу открывать все данные?</summary>
-          <p>Нет. Сначала определим, какие данные нужны для одной задачи.</p>
-        </details>
-        <details>
-          <summary>У нас задача не про продажи. Есть смысл обратиться?</summary>
-          <p>Да. Можно начать с ручной обработки данных, отчётов или другого процесса, который отнимает время.</p>
-        </details>
-      </div>
+      </details>
+      <details>
+        <summary>Нужно ли подключать CRM?</summary>
+        <p>Не всегда. Для некоторых задач достаточно Telegram или таблицы. Если нужно разбирать сделки из CRM, согласуем, к чему нужен доступ.</p>
+      </details>
+      <details>
+        <summary>Нужно ли сразу открывать все данные?</summary>
+        <p>Нет. Сначала определим, какие данные нужны для одной задачи.</p>
+      </details>
+      <details>
+        <summary>У нас задача не про продажи. Есть смысл обратиться?</summary>
+        <p>Да. Можно начать с ручной обработки данных, отчётов или другого процесса, который отнимает время.</p>
+      </details>
     </div>
   </div>
 </section>
 
 <section id="start" class="meeting-contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <h2 id="contact-title">Расскажите, что у вас буксует</h2>
-    <p class="lede">Хватит одного примера: что приходится делать вручную или где работа регулярно застревает.</p>
+    <h2 id="contact-title">С чего может начаться обсуждение</h2>
+    <p class="lede">Два примера того, как можно рассказать о ручной работе или процессе, который регулярно застревает.</p>
     <div class="meeting-channel-grid">
       <article class="meeting-channel">
         <h3>Голосовой разговор</h3>
@@ -287,15 +275,15 @@ h2{font-weight:520;letter-spacing:-.05em;font-size:clamp(34px,4.9vw,64px)}
   </div>
 </section>
 </main><footer><div class="wrap footer-inner"><a class="brand" href="#">ЛидгенБюро</a><span>ИИ и автоматизация для бизнеса</span></div></footer><script>
-const leadName = document.getElementById('lead-name');
-const leadPhone = document.getElementById('lead-phone');
+const leadForm = document.getElementById('lead-form');
 const leadStatus = document.getElementById('lead-status');
 const leadPreview = document.getElementById('lead-preview');
-leadPreview.addEventListener('click', () => {
-  if (!leadName.reportValidity() || !leadPhone.reportValidity()) return;
+leadForm.addEventListener('submit', event => {
+  event.preventDefault();
   leadStatus.textContent = 'Демо завершено. Данные не отправлены.';
 });
-document.getElementById('lead-form').addEventListener('input', () => {
+leadPreview.type = 'submit';
+leadForm.addEventListener('input', () => {
   leadStatus.textContent = '';
 });
 
